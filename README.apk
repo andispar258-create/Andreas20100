@@ -1,0 +1,20 @@
+[visual]
+grid_density = "24px"
+hitboxes = true
+palette = "neon_blue"
+trail_mode = "smooth"
+
+[speed]
+default = 1.0
+slow = 0.45
+sync_to_music = true
+
+[checkpoints]
+auto = true
+interval = 6
+persistent = true
+
+[editor]
+trigger_flow = true
+portal_preview = true
+layer_highlight = true
